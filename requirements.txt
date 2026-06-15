@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+pillow
+python-dotenv
+requests
+streamlit-option-menu
+python-docx
+matplotlib
