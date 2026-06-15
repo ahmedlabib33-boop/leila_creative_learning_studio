@@ -1,10 +1,4 @@
-[server]
-port = 8642
-address = "127.0.0.1"
+﻿[server]
 headless = true
-runOnSave = true
-fileWatcherType = "auto"
-
-[browser]
-serverAddress = "127.0.0.1"
-serverPort = 8642
+port = 8501
+address = "0.0.0.0"
